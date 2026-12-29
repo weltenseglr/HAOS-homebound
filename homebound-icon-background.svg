@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title id="title">Homebound</title>
+  <desc id="desc">A house outline containing two network interfaces connected by opposing arrows.</desc>
+  <rect width="1254" height="1254" fill="#123C4B"/>
+  <g fill="none" stroke="#E1F7F9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- House -->
+    <g stroke-width="42">
+      <path d="M214 547 L627 225 L1040 547"/>
+      <path d="M282 494 V957 Q282 984 309 984 H945 Q972 984 972 957 V494"/>
+    </g>
+    <!-- Network interfaces and bidirectional traffic -->
+    <g stroke-width="28">
+      <rect x="384" y="598" width="129" height="215" rx="31"/>
+      <rect x="744" y="598" width="129" height="215" rx="31"/>
+      <path d="M513 646 H699 M652 599 L699 646 L652 693"/>
+      <path d="M744 763 H559 M606 716 L559 763 L606 810"/>
+    </g>
+  </g>
+</svg>
